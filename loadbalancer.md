@@ -936,6 +936,11 @@ Microservices
 ---
 
 For HLD interviews, remember:
+<img width="296" height="437" alt="Screenshot 2026-12-16 114725" src="https://github.com/user-attachments/assets/6c8d97c3-035e-4618-8602-52072b187810" />
+<img width="279" height="319" alt="Screenshot 2026-12-16 114746" src="https://github.com/user-attachments/assets/aef4f691-0377-4a21-b98b-be331297bb0a" />
+<img width="429" height="422" alt="Screenshot 2026-12-16 114821" src="https://github.com/user-attachments/assets/0460f33a-a0ab-4143-b2b1-995eb51be2ea" />
+<img width="335" height="403" alt="Screenshot 2026-12-16 113847" src="https://github.com/user-attachments/assets/434a6f63-5c64-4aa1-bd66-e2b94e5c8f0a" />
+
 
 **Hardware LB = dedicated appliance with high performance**
 **Software LB = flexible, cheaper, cloud-friendly solution**
